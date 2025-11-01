@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription - Fusion Féminine</title>
+  <style>
+    /* --- Styles généraux --- */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #f8d7eb);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background: #fff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      max-width: 500px;
+      width: 100%;
+      text-align: center;
+    }
+
+    h1 {
+      color: #e75480;
+      margin-bottom: 10px;
+    }
+
+    p.description {
+      color: #555;
+      font-size: 15px;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    form {
+      text-align: left;
+    }
+
+    label {
+      font-weight: 600;
+      color: #444;
+      display: block;
+      margin-top: 15px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    input:focus, select:focus {
+      border-color: #e75480;
+      outline: none;
+      box-shadow: 0 0 5px rgba(231, 84, 128, 0.3);
+    }
+
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(to right, #e75480, #ff80ab);
+      border: none;
+      border-radius: 10px;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: linear-gradient(to right, #d64570, #ff6699);
+    }
+
+    footer {
+      margin-top: 25px;
+      font-size: 13px;
+      color: #777;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Fusion Féminine 2025</h1>
+    <p class="description">
+      Bienvenue sur le formulaire d’inscription à <strong>Fusion Féminine</strong> 🌸  
+      Un événement dédié aux femmes MIAGE & Actuariat, pour partager, inspirer et briller ensemble !
+    </p>
+
+    <form action="traitement.php" method="post">
+      <label for="nom">Nom :</label>
+      <input type="text" id="nom" name="nom" placeholder="Ex : Traoré" required>
+
+      <label for="prenom">Prénom :</label>
+      <input type="text" id="prenom" name="prenom" placeholder="Ex : Aïssata" required>
+
+      <label for="niveau">Niveau :</label>
+      <select id="niveau" name="niveau" required >
+        <option value="">-- Sélectionnez votre niveau --</option>
+        <option>Licence 1</option>
+        <option>Licence 2</option>
+        <option>Licence 3</option>
+        <option>Master 1</option>
+        <option>Master 2</option>
+        <option>Aînée</option>
+      </select>
+
+      <label for="filiere">Filière :</label>
+      <select id="filiere" name="filiere" required>
+        <option value="">-- Sélectionnez votre filière --</option>
+        <option>MIAGE</option>
+        <option>Actuariat</option>
+      </select>
+
+      <label for="telephone">Numéro de téléphone :</label>
+      <input type="tel" id="telephone" name="telephone" placeholder="+225 07 00 00 00 00" required>
+
+      <label for="email">Adresse e-mail :</label>
+      <input type="email" id="email" name="email" placeholder="Ex : exemple@gmail.com">
+
+      <label for="infos">Souhaitez-vous recevoir des infos sur nos prochaines activités ?</label>
+      <select id="infos" name="infos">
+        <option>Oui</option>
+        <option>Non</option>
+      </select>
+
+      <button type="submit">S'inscrire</button>
+    </form>
+
+    <footer>© 2025 Fusion Féminine | Tous droits réservés</footer>
+  </div>
+
+</body>
+</html>
